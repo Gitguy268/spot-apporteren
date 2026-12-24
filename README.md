@@ -8,11 +8,10 @@ Play fetch with Spot the black labrador, in one HTML file. The interface is in D
 
 For the larger version, see [spot-fetch](https://github.com/Gitguy268/spot-fetch).
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/spot-apporteren](https://gitguy268.github.io/spot-apporteren/) · [spot-apporteren.vercel.app](https://spot-apporteren.vercel.app)
-<!-- /live-links -->
+![Spot waits next to the player for the ball](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/spot-apporteren](https://gitguy268.github.io/spot-apporteren/) · [spot-apporteren.vercel.app](https://spot-apporteren.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -23,7 +22,6 @@ For the larger version, see [spot-fetch](https://github.com/Gitguy268/spot-fetch
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Licence
 
